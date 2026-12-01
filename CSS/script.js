@@ -35,14 +35,14 @@ $(document).ready(function(){
 
     // typing text animation script
     var typed = new Typed(".typing", {
-        strings: ["Learer", "Developer", "Student"],
+        strings: ["Learner", "Developer", "Student"],
         typeSpeed: 100,
         backSpeed: 60,
         loop: true
     });
 
     var typed = new Typed(".typing-2", {
-        strings: ["Learer", "Developer", "Student"],
+        strings: ["Learner", "Developer", "Student"],
         typeSpeed: 100,
         backSpeed: 60,
         loop: true
